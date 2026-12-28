@@ -1,111 +1,53 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d1d1f,50:a855f7,100:6366f1&height=220&section=header&text=JASSBR&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=fullstack%20engineer%20%C2%B7%20Lyon,%20FR&descSize=18&descAlignY=55&descColor=ffffffaa" />
-
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&repeat=true&width=620&height=30&lines=I+don't+just+write+code+%E2%80%94+I+ship.;.NET+%7C+Next.js+%7C+React+%7C+Node.js+%7C+Go;building+products+from+zero+to+production" alt="Typing SVG" /></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Les lettres de YASSIR portent une route comme les piliers d’un pont. Chaque ancienne lettre est remplacée par une neuve sans arrêter la circulation."></picture>
 
-<br/><br/>
+# Je modernise sans rien casser.
 
-[![Portfolio](https://img.shields.io/badge/jassbr.me-1d1d1f?style=for-the-badge&logo=vercel&logoColor=white)](https://jassbr.me)
-[![LinkedIn](https://img.shields.io/badge/yassir--sabbar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yassir-sabbar)
-[![Email](https://img.shields.io/badge/contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yassirsabbar1@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=JASSBR&style=for-the-badge&color=a855f7&label=VISITORS)](https://github.com/JASSBR)
+Développeur full stack **.NET et Angular**
+
+<a href="https://jassbr.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="38" alt="Portfolio"></picture></a> <a href="https://linkedin.com/in/yassir-sabbar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="38" alt="LinkedIn"></picture></a> <a href="mailto:yassirsabbar1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="38" alt="M’écrire"></picture></a>
 
 </div>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/lyon-dark.svg"><img src="assets/lyon-light.svg" width="100%" alt="Lyon, au confluent de la Saône et du Rhône : .NET et Angular s’y rejoignent pour former full stack. Fourvière et le Crayon brillent comme à la Fête des Lumières."></picture>
 
-### `> whoami`
+<br>
 
-I'm Yassir — I build fullstack products from zero to production.
-**.NET + Angular** when the backend needs to be bulletproof. **Next.js** when speed and DX matter.
-Currently going deep on **Go** because performance is a feature.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parcours-dark.svg"><img src="assets/parcours-light.svg" width="100%" alt="Mon parcours, sous forme de route. Mobiblanc à Casablanca en 2022 : API backend. DEKRA à Casablanca de 2022 à 2025 : .NET et Angular en production. Ornisec à Rennes en 2025 : Python et React. Ouiactive à Lyon de 2025 à 2026 : Next.js et Node.js."></picture>
 
----
+<br>
 
-### `> stack --current`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/competences-dark.svg"><img src="assets/competences-light.svg" width="100%" alt="Un clic traverse les quatre couches d’une application, puis revient. Interface : Angular, TypeScript, React, Next.js. Backend : C#, .NET, ASP.NET Core, Node.js. Données : SQL Server, PostgreSQL, EF Core. Livraison : Docker, CI/CD, Azure, Kubernetes."></picture>
 
-<div align="center">
+<br>
 
-**Daily drivers**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/points-forts-dark.svg"><img src="assets/points-forts-light.svg" width="100%" alt="Mes points forts : moderniser sans casser, comprendre le métier, rendre fiable, livrer jusqu’au bout."></picture>
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,react,nextjs&theme=dark" alt="daily drivers" /></a>
+<br>
 
-**Infrastructure & Data**
+<a href="https://github.com/JASSBR/comptoir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/comptoir-dark.svg"><img src="assets/comptoir-light.svg" width="100%" alt="Comptoir : chaque point est une commande. Le prix du nouveau code vient se poser exactement sur celui de l’ancien."></picture></a>
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,rabbitmq,postgres,githubactions&theme=dark" alt="infra" /></a>
+Une application de 2014, modernisée pièce par pièce. [**Essayer**](https://comptoir.jassbr.me/app/) · [Code](https://github.com/JASSBR/comptoir)
 
-**Leveling up**
+<br>
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=go&theme=dark" alt="learning" /></a>
+<a href="https://github.com/JASSBR/ledgerline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ledgerline-dark.svg"><img src="assets/ledgerline-light.svg" width="100%" alt="Ledgerline : des pièces circulent sans arrêt entre Alice et Bob, et leur total ne change jamais."></picture></a>
 
-</div>
+Une banque de virements en trois services .NET. [**Essayer**](https://ledgerline.jassbr.me) · [Code](https://github.com/JASSBR/ledgerline)
 
----
+<br>
 
-### `> ls ./featured`
+<a href="https://github.com/JASSBR/claimflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/claimflow-dark.svg"><img src="assets/claimflow-light.svg" width="100%" alt="ClaimFlow : une première personne approuve un paiement de 25 000 euros, mais elle est refusée quand elle veut aussi le verser. Une deuxième personne le verse."></picture></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Des sinistres relus par une IA, décidés par des humains. [**Essayer**](https://claimflow.jassbr.me) · [Code](https://github.com/JASSBR/claimflow)
 
-#### [Ledgerline](https://github.com/JASSBR/ledgerline)
-A transfer bank as three .NET microservices — event sourcing, payments saga, fraud desk.
-Load-tested: 25 transfers/s on the same two accounts, never a cent lost or duplicated.
-> `.NET 10` · `Angular 22` · `RabbitMQ` · `Kubernetes` · `Azure`
-
-**[▶ Live demo](https://ledgerline.jassbr.me)**
-
-</td>
-<td width="50%" valign="top">
-
-#### [Comptoir](https://github.com/JASSBR/comptoir)
-A 2014 .NET Framework / AngularJS app migrated route by route to .NET 10 + Angular — no rewrite.
-YARP facade, shadow traffic, differential tests against the legacy stored procedures.
-> `.NET Framework 4.8 → .NET 10` · `AngularJS → Angular 22` · `YARP`
-
-**[▶ Live demo](https://comptoir.jassbr.me)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [ClaimFlow](https://github.com/JASSBR/claimflow)
-Insurance claims handling with the safeguards of a regulated business.
-Delegated authority, four-eyes settlement, and an AI reviewer that cites the policy page.
-> `.NET 10` · `Angular 22` · `PostgreSQL` · `Claude`
-
-**[▶ Live demo](https://claimflow.jassbr.me)**
-
-</td>
-<td width="50%" valign="top">
-
-#### [DevLab](https://github.com/JASSBR/devlab-dotnet-angular)
-ASP.NET Core and Angular explained by the code that runs: each lesson is a live demo
-wired to the real API, next to the exact source files behind it.
-> `.NET 10` · `Angular 22` · `Interactive lab`
-
-**[▶ Live demo](https://devlab-dotnet-angular.vercel.app)**
-
-</td>
-</tr>
-</table>
-
-<sub>Also: [BlazorGlow](https://github.com/JASSBR/blazorglow) (Blazor UI library) · [BuildFlow](https://github.com/JASSBR/buildflow-mvp) (CI/CD insights SaaS)</sub>
-
----
+<br>
 
 <div align="center">
 
-### `> git log --oneline --graph`
+[DevLab](https://github.com/JASSBR/devlab-dotnet-angular) · [BlazorGlow](https://github.com/JASSBR/blazorglow) · [BuildFlow](https://github.com/JASSBR/buildflow-mvp) · [Mythos](https://github.com/JASSBR/mythos-mvp)
 
-<img width="60%" src="https://streak-stats.demolab.com?user=JASSBR&theme=dark&hide_border=true&ring=a855f7&fire=6366f1&currStreakLabel=a855f7&sideLabels=86868b&dates=555555&currStreakNum=ffffff&sideNums=ffffff&background=1d1d1f" alt="streak" />
-
-<br/>
-
-<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=JASSBR&bg_color=1d1d1f&color=a855f7&line=6366f1&point=ffffff&area=true&area_color=a855f7&hide_border=true" alt="activity" />
+<sub>Projets personnels, données fictives. Une démo en veille met jusqu’à 40 secondes à s’ouvrir.</sub>
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d1d1f,50:a855f7,100:6366f1&height=100&section=footer" />
