@@ -46,7 +46,7 @@ Des sinistres relus par une IA, décidés par des humains. [**Essayer**](https:/
 
 <div align="center">
 
-[DevLab](https://github.com/JASSBR/devlab-dotnet-angular) · [BlazorGlow](https://github.com/JASSBR/blazorglow) · [BuildFlow](https://github.com/JASSBR/buildflow-mvp) · [Mythos](https://github.com/JASSBR/mythos-mvp)
+[DevLab](https://github.com/JASSBR/devlab-dotnet-angular) · [BlazorGlow](https://github.com/JASSBR/blazorglow) · [Mythos](https://github.com/JASSBR/mythos-mvp)
 
 <sub>Projets personnels, données fictives. Une démo en veille met jusqu’à 40 secondes à s’ouvrir.</sub>
 
