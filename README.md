@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Les lettres de YASSIR portent une route comme les piliers d’un pont. Chaque ancienne lettre est remplacée par une neuve sans arrêter la circulation."></picture>
 
-# Je modernise sans rien casser.
+# Je construis des applis qui tiennent.
 
 Développeur full stack **.NET et Angular**
 
